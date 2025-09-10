@@ -1,0 +1,98 @@
+body {
+  border: 1px solid #888888;
+  margin: 3% auto;
+  width: 21cm;
+  min-height: 27.9cm;
+  box-shadow: -6px 6px 12px #888888;
+  padding: 2cm 2.5cm;
+}
+
+.leonname{
+    padding-top: 30px;
+}
+
+.unterschrift{
+    padding-top: min(50px, 80px);
+}
+
+.absender{
+    padding-left: 50%;
+}
+.ort{
+    padding-top: 100px;
+}
+
+table td, table th {
+    padding: 10px;
+    ;
+}
+.unterschrift {
+    width: 200px;
+}
+h1, h2 ,p ,table td, table th, ul {
+    font-family: Arial, sans-serif;
+}
+
+
+
+table.rechnung {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table.rechnung th, table.rechnung td {
+    border: 2px solid #333333;
+    padding: 10px 16px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+table.rechnung th {
+    background-color: #cccccc;
+    font-weight: bold;
+    text-align: left;
+}
+
+table.rechnung th .small {
+    font-size: 11px;
+    vertical-align: super;
+}
+
+table.rechnung .total td {
+    border-bottom: double 4px #333333;
+    font-weight: bold;
+    background: none;
+    font-size: 16px;
+}
+
+table.rechnung .total td:not(:last-child) {
+    border: none;
+    background: none;
+}
+
+td:first-child {
+    background-color: #f1f0f0;
+}
+
+.danke{
+    padding-top: 50px;
+}
+.anhangtitle{
+    padding-top: 50px;
+}
+ul, ol {
+    margin-left: 0;
+    padding-left: 1.2em;
+}
+
+
+
+#bottom_icons img{
+
+border: 1px solid rgb(128, 128, 128);
+border-radius: 3px;
+float:right;
+margin-right:5px;
+margin-left:2px;
+margin-top:5px;
