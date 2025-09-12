@@ -1,0 +1,150 @@
+
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+}
+
+.flex-container {
+    display: grid;
+    margin: 0 auto;
+    width: 90%;
+    max-width: 1400px;
+    grid-template-columns: 1fr 400px;
+    grid-template-rows: auto auto 1fr auto;
+    grid-gap: 20px;
+    grid-template-areas: 
+        "Titel Titel"
+        "nav nav" 
+        "Bild Slogan"
+        "footer footer";
+    padding: 20px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.Titel {
+    grid-area: Titel;
+    font-size: 80px;
+}
+
+.nav {
+    grid-area: nav;
+    text-decoration: none;
+}
+
+.Bild {
+    grid-area: Bild; 
+}
+
+.Slogan {
+    grid-area: Slogan;
+    font-size: 60px;
+}
+.footer {
+    grid-area: footer;
+    
+}
+.Titel,
+.nav,
+.Bild,
+.Slogan,
+.footer {
+    border: 2px solid black;
+    color: #000000;
+    padding: 15px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    
+   
+    transition: all 0.3s ease;
+}
+
+
+#main-nav {
+display: flex;
+justify-content: space-around;
+
+}
+
+.main-menu {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.main-menu li {
+    padding: 10px 15px;
+}
+
+.main-menu a {
+    text-decoration: none;
+    color: #000000;
+    font-weight: bold;
+}
+
+
+@media screen and (max-width: 1200px) {
+    .flex-container { 
+        width: 95%;
+        grid-template-columns: 1fr 300px;
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+    .flex-container {
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+            "Titel"
+            "Titel"
+            "nav" 
+            "Bild"
+            "Slogan"
+            "footer";
+    }
+    
+    .main-menu {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .Titel,
+    .nav,
+    .Bild,
+    .Slogan {
+        padding: 10px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .flex-container {
+        width: 95%;
+        grid-gap: 10px;
+    }
+    
+    .Titel,
+    .nav,
+    .Bild,
+    .Slogan {
+        padding: 8px;
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .flex-container {
+        grid-template-areas: 
+            "Titel"
+            "nav" 
+            "Slogan"
+            "Bild"
+            "footer";
+    }
+}

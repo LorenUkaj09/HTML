@@ -1,0 +1,83 @@
+img {
+    width: 350px;
+    height: auto;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.container {
+    padding: 0px 20px;
+}
+
+.schoenheit-section {
+    display: flex;
+    justify-content: space-around;
+}
+
+h2 {
+    text-align: center;
+}
+
+p {
+    padding: 15px;
+    background-color: #f5f5f5;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin: 10px;
+    line-height: 1.6;
+}
+
+.facts-text-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto auto auto;
+    grid-template-areas:    "eins  zwei" 
+                            "drei  vier" 
+                            "fuenf  fuenf"
+                            "footer footer";
+    gap: 20px;
+
+    
+}
+
+.fact-eins {
+    grid-area: eins;
+}
+
+.fact-zwei {
+    grid-area: zwei;
+}
+
+.fact-drei {
+    grid-area: drei;
+}
+
+.fact-vier {
+    grid-area: vier;
+}
+
+.fact-fuenf {
+    grid-area: fuenf;
+}
+.foooter{
+grid-area: footer;
+
+}
+
+@media screen and (max-width: 770px) {
+    img {
+       /* width: 200px;  cool wäre: animieren*/
+    }
+
+    .schoenheit-section  {
+        flex-direction: column;
+        flex-wrap: wrap;
+        align-content: center;
+        
+    }
+
+    h3 {
+        text-align: center;
+    }
+}
+

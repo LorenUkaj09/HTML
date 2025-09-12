@@ -1,0 +1,162 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #b7cfb2;
+}
+
+.flex-container {
+    display: grid;
+    margin: 0 auto;
+    width: 90%;
+    max-width: 1200px;
+    grid-template-columns: 1fr 1fr; 
+    grid-template-rows: auto auto auto auto auto;
+    grid-gap: 20px;
+    grid-template-areas: 
+        "Titel Titel"    
+        "Bild1 Bild1"  
+        "Bild2 Bild2"    
+        "Bild3 Bild3"    
+        "Link Link";
+    padding: 20px;
+}
+
+.Titel {
+    grid-area: Titel;
+    font-size: 80px;
+    text-align: center;
+}
+
+.Bild1 {
+    grid-area: Bild1;
+}
+
+.Bild1 img, .Bild2 img, .Bild3 img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.Bild1 img:hover, .Bild2 img:hover, .Bild3 img:hover {
+    transform: scale(1.02);
+}
+
+.Bild2 {
+    grid-area: Bild2;
+}
+
+.Bild3 {
+    grid-area: Bild3;
+}
+
+.Bild3 img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.Link {
+    grid-area: Link;
+    text-align: center;
+}
+
+.Link a {
+    color: rgb(1, 57, 153);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.Link a:hover {
+    color: #2c7be5;
+}
+
+.Titel, .Bild1, .Bild2, .Bild3, .Link {
+    border: 2px solid rgb(1, 57, 153);
+    color: #000000;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+#main-nav {
+    display: flex;
+    justify-content: space-around;
+}
+
+.main-menu {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.main-menu li {
+    padding: 10px 15px;
+}
+
+
+@media screen and (max-width: 1200px) {
+    .flex-container {
+        width: 95%;
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .flex-container {
+        width: 95%;
+        padding: 15px;
+        grid-gap: 15px;
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+            "Titel"
+            "Bild1"
+            "Bild2"
+            "Bild3"
+            "Link"
+            "footer";
+    }
+    
+    .main-menu {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .Titel {
+        font-size: 60px;
+        padding: 15px;
+    }
+    
+    .Bild1 img, .Bild2 img, .Bild3 img {
+        max-width: 95%;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .flex-container {
+        width: 95%;
+        grid-gap: 10px;
+    }
+    
+    .Titel {
+        font-size: 40px;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .flex-container {
+        grid-template-areas: 
+            "Titel"
+            "Bild1"
+            "Bild2"
+            "Bild3"
+            "Link"
+            "footer";
+    }
+}
